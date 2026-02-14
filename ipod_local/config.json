@@ -1,0 +1,23 @@
+{
+  "music_path": "./music",
+  "theme": "default",
+  "udp_enabled": true,
+  "udp_port": 9090,
+  "keyboard": {
+    "up": "Up",
+    "down": "Down",
+    "select": "Right",
+    "back": "Left",
+    "play": "space",
+    "next": "Control-Right",
+    "prev": "Control-Left"
+  },
+  "menu_items": [
+    "Music",
+    "Playlists",
+    "Artists",
+    "Albums",
+    "Now Playing",
+    "Settings"
+  ]
+}

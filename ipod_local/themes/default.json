@@ -1,0 +1,29 @@
+{
+  "name": "iPod Classic",
+  "screen": {
+    "background": "#FFFFFF",
+    "border_color": "#000000",
+    "border_width": 4,
+    "radius": 8,
+    "margin": 24
+  },
+  "list": {
+    "header_height": 28,
+    "item_height": 32,
+    "font_family": "Helvetica",
+    "font_size": 14,
+    "header_font_size": 14,
+    "text_color": "#212426",
+    "header_color": "#212426",
+    "highlight_bg": "#5CA4E0",
+    "highlight_text": "#FFFFFF"
+  },
+  "now_playing": {
+    "title_size": 15,
+    "subtitle_size": 13,
+    "subtitle_color": "#757778",
+    "progress_height": 12,
+    "progress_color": "#5CA4E0",
+    "time_font_size": 12
+  }
+}

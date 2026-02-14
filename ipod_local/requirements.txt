@@ -1,0 +1,10 @@
+# UI
+# tkinter is in Python stdlib
+
+# Local music: tags + multi-format playback (mp3, flac, wav, ogg, m4a, aac, etc.)
+mutagen>=1.46.0
+python-vlc>=3.0.0
+Pillow>=9.0.0
+
+# Optional: if python-vlc not available on target, uncomment for SDL/portable fallback
+# pygame>=2.1.0
